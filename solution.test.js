@@ -51,4 +51,4 @@ assertEqual(
   "Handles negatives and interpolation"
 );
 
-console.log("🎉 All tests passed");
+console.log("All tests cased  passed");
